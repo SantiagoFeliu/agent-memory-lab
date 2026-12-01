@@ -52,3 +52,7 @@ Agents can reason within a session but often lose decisions, relationships and o
 
 ## License
 MIT. Third-party components retain their own licenses and terms. This repository does not distribute their source code.
+
+## Community and contributions
+
+Share feedback on the historical design and propose synthetic experiments that clarify its trade-offs. Open a GitHub issue with relevant versions, expected behavior and reproducible steps, where applicable. If this repository is useful to your work, consider starring it.
